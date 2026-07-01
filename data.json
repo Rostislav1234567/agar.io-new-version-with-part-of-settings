@@ -1,0 +1,42 @@
+{
+    "coins": 11636,
+    "gems": 10,
+    "owned_skins": [
+        "default",
+        "sth64",
+        "sth60",
+        "sth55",
+        "sth",
+        "sth56",
+        "fox",
+        "turtle",
+        "spider",
+        "lion",
+        "green",
+        "sth11",
+        "man",
+        "sth3",
+        "sth65",
+        "sth51",
+        "custom",
+        "sth10"
+    ],
+    "selected_skin": "custom",
+    "custom_player": {
+        "color": [
+            175,
+            175,
+            175
+        ],
+        "eye_color": [
+            114,
+            184,
+            90
+        ],
+        "border_color": [
+            134,
+            98,
+            147
+        ]
+    }
+}
